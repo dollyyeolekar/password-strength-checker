@@ -2,7 +2,7 @@
 
 A simple web tool that checks the strength of a password in real time and gives feedback on how to improve it.
 
-Live demo: _add your deployed link here once hosted_
+Live demo: https://dollyyeolekar.github.io/password-strength-checker/
 
 ## Features
 - Checks password length (8+ characters)
