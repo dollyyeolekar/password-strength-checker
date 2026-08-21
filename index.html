@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Password Strength Checker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone">
+  <p class="eyebrow">Security Check</p>
+  <h1>Password<br>Strength</h1>
+  <p class="subtitle">Type a password below to see how strong it is.</p>
+
+  <div class="field">
+    <span class="lock">🔒</span>
+    <input type="password" id="pwd" placeholder="Password" autocomplete="off">
+    <button class="toggle" id="toggleBtn" type="button">Show</button>
+  </div>
+
+  <div class="meter">
+    <div class="meter-track"><div class="meter-fill" id="dialFill"></div></div>
+    <div class="meter-row">
+      <span class="meter-label" id="dialLabel">Enter a password</span>
+      <span class="meter-count" id="readout">0/5</span>
+    </div>
+  </div>
+
+  <div class="checks">
+    <span class="chip" id="c-len">8+ characters</span>
+    <span class="chip" id="c-upper">Uppercase</span>
+    <span class="chip" id="c-lower">Lowercase</span>
+    <span class="chip" id="c-num">Number</span>
+    <span class="chip" id="c-special">Symbol</span>
+  </div>
+
+  <button class="cta" id="brief" type="button" disabled>Keep typing to check</button>
+
+  <p class="footnote">Nothing typed here is stored or sent anywhere</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
